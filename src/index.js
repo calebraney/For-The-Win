@@ -7,10 +7,12 @@ import {
   checkContainer,
 } from './utilities';
 import { accordion } from './interactions/accordion';
+import { banner } from './interactions/banner';
 import { countUp } from './interactions/count-up';
 import { load } from './interactions/load';
 import { marquee } from './interactions/marquee';
 import { scrollIn } from './interactions/scroll-in';
+import { scrolling } from './interactions/scrolling';
 import { slider } from './interactions/slider';
 import { tabs } from './interactions/tabs';
 
@@ -43,6 +45,7 @@ document.addEventListener('DOMContentLoaded', function () {
         if (!reduceMotion) {
           // scrollIn();
           countUp();
+          scrolling();
         }
       }
     );
@@ -51,6 +54,7 @@ document.addEventListener('DOMContentLoaded', function () {
     slider();
     tabs();
     accordion();
+    banner();
   };
   gsapInit();
 
