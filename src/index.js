@@ -7,6 +7,7 @@ import {
   checkContainer,
 } from './utilities';
 import { accordion } from './interactions/accordion';
+import { countUp } from './interactions/count-up';
 import { load } from './interactions/load';
 import { marquee } from './interactions/marquee';
 import { scrollIn } from './interactions/scroll-in';
@@ -40,7 +41,8 @@ document.addEventListener('DOMContentLoaded', function () {
         load(reduceMotion);
         //conditional interactions (if reduce motion is off)
         if (!reduceMotion) {
-          scrollIn();
+          // scrollIn();
+          countUp();
         }
       }
     );
